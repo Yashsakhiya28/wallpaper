@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "761370562085",
+    "project_id": "wallpaper-75779",
+    "storage_bucket": "wallpaper-75779.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761370562085:android:e24f0611d7c8e7ac6739cc",
+        "android_client_info": {
+          "package_name": "com.example.wallpaper_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "761370562085-dj6tfucrealdkdkbm15efvh0klsle9aa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDxwZV_JsUxJshEf4ev1cjylBvMPy3qx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "761370562085-dj6tfucrealdkdkbm15efvh0klsle9aa.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

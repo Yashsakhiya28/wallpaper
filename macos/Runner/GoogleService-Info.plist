@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>761370562085-4upo4u5m9if2sjflp2ne5jab8uk58n6h.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.761370562085-4upo4u5m9if2sjflp2ne5jab8uk58n6h</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDYow97faODd0LUNmgqNrLm1Q3mKhI_F1M</string>
+	<key>GCM_SENDER_ID</key>
+	<string>761370562085</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.wallpaperApp</string>
+	<key>PROJECT_ID</key>
+	<string>wallpaper-75779</string>
+	<key>STORAGE_BUCKET</key>
+	<string>wallpaper-75779.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:761370562085:ios:19a9bb895c30e06c6739cc</string>
+</dict>
+</plist>
